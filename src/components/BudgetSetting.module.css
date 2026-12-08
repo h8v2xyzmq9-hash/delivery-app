@@ -1,0 +1,79 @@
+.placeholder {
+  height: 40px;
+  margin-top: 16px;
+}
+
+.view {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.pill {
+  height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--primary);
+  border-radius: 20px;
+  background: var(--primary-soft);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.clear {
+  border: none;
+  background: none;
+  color: var(--text-sub);
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.form {
+  margin-top: 16px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 16px; /* 16px 미만이면 iOS가 입력 시 화면을 확대합니다. */
+}
+
+.save,
+.cancel {
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.save {
+  border: none;
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.cancel {
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.error {
+  margin-top: 4px;
+  color: var(--danger);
+  font-size: 13px;
+}

@@ -1,0 +1,92 @@
+.title {
+  padding: 24px 0 4px;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.storeLink {
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.list {
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.itemName {
+  font-weight: 700;
+}
+
+.itemPrice {
+  color: var(--text-sub);
+  font-size: 14px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.controls button {
+  min-width: 32px;
+  height: 32px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.controls .remove {
+  padding: 0 10px;
+  color: var(--text-sub);
+  font-size: 13px;
+}
+
+.summary {
+  display: grid;
+  gap: 8px;
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.summary div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.summary .total {
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.messages {
+  display: grid;
+  gap: 4px;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.warning {
+  color: var(--danger);
+}
+
+.info {
+  color: var(--primary);
+}

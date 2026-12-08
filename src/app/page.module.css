@@ -1,0 +1,14 @@
+.hero {
+  padding: 24px 0 20px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.subtitle {
+  margin-top: 4px;
+  color: var(--text-sub);
+  font-size: 14px;
+}
