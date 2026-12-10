@@ -64,3 +64,10 @@ src/
 ├─ data/                   # 예시 데이터 (백엔드 대신)
 └─ types/                  # 타입 정의
 ```
+
+
+## 트러블슈팅
+
+| 문제 | 원인 | 해결 |
+| --- | --- | --- |
+| iOS Safari에서 버튼 글자가 파란색으로 표시 ([#1](../../issues/1)) | `button`이 부모 글자색을 상속하지 않음 | 전역 CSS에 `color: inherit`, `appearance: none` 추가 |
