@@ -30,7 +30,10 @@ a {
 
 button {
   font: inherit;
+  color: inherit;          /* 부모의 글자색을 물려받기 */
   cursor: pointer;
+  -webkit-appearance: none; /* iOS 기본 버튼 모양 제거 */
+  appearance: none;
 }
 
 button:disabled {
